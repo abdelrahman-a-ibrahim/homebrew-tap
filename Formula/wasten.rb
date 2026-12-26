@@ -2,7 +2,7 @@
 class Wasten < Formula
   desc "Find wasted cloud spend in one command (read-only, AWS)"
   homepage "https://cloud-wasten.pages.dev"
-  version "0.2.0"
+  version "0.3.0"
   license :cannot_represent # proprietary; see the project LICENSE
 
   DIST = "https://github.com/abdelrahman-a-ibrahim/cloud-wasten-dist/releases/download"
@@ -10,7 +10,7 @@ class Wasten < Formula
   on_macos do
     on_arm do
       url "#{DIST}/v#{version}/wasten-#{version}-macos-arm64.tar.gz"
-      sha256 "892bdd65b6828d3f9e9e0a3d59cb5eca84ff8de4803492073d78ec9050f83765"
+      sha256 "930c1a290ecc197cc219c8935f5df13fd3b61f1e5844b1caea0a9c896f3c35a1"
     end
     # The beta has no Intel build; without this, Intel Macs get a confusing error.
     depends_on arch: :arm64
@@ -19,11 +19,11 @@ class Wasten < Formula
   on_linux do
     on_arm do
       url "#{DIST}/v#{version}/wasten-#{version}-linux-arm64.tar.gz"
-      sha256 "14dc88034aaf6ffbf08abfd0cae7e26ca2ef7af3645dda73c78badf4aca18b59"
+      sha256 "2a31b4ca590e103cd3514d99344bb06b5b6a85d48597eb1e204ee17df9018788"
     end
     on_intel do
       url "#{DIST}/v#{version}/wasten-#{version}-linux-x64.tar.gz"
-      sha256 "f4a64ea45957248f363502fe9de495f4bb29f1e440a0aedc7dee75dd00991eb7"
+      sha256 "e97e34ab346c15ad05ec090df48cf7a245ae0b8d22e0a6e9e79db50f21b187c9"
     end
   end
 
