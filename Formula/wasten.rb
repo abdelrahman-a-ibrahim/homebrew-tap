@@ -17,9 +17,14 @@ class Wasten < Formula
   end
 
   on_linux do
-    depends_on arch: :x86_64
-    url "#{DIST}/v#{version}/wasten-#{version}-linux-x64.tar.gz"
-    sha256 "f4a64ea45957248f363502fe9de495f4bb29f1e440a0aedc7dee75dd00991eb7"
+    on_arm do
+      url "#{DIST}/v#{version}/wasten-#{version}-linux-arm64.tar.gz"
+      sha256 "14dc88034aaf6ffbf08abfd0cae7e26ca2ef7af3645dda73c78badf4aca18b59"
+    end
+    on_intel do
+      url "#{DIST}/v#{version}/wasten-#{version}-linux-x64.tar.gz"
+      sha256 "f4a64ea45957248f363502fe9de495f4bb29f1e440a0aedc7dee75dd00991eb7"
+    end
   end
 
   def install
